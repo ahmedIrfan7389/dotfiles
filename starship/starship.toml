@@ -1,0 +1,46 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
+palette = "gruvbox"
+
+format = """\
+$os\
+$directory\
+$git_branch\
+$line_break\
+$character"""
+
+[palettes.gruvbox]
+dark = "#282828"
+cream = "#fbf1c7"
+muted = "#d5c4a1"
+slate = "#928374"
+orange = "#fe8019"
+red = "#cc241d"
+
+[os]
+disabled = false
+format = "[$symbol]($style)"
+style = "fg:slate"
+
+[os.symbols]
+Arch = "󰣇"
+
+[character]
+success_symbol = "[❯](fg:cream bold)"
+error_symbol = "[❯](fg:red bold)"
+vicmd_symbol = "[❮](fg:slate)"
+
+[directory]
+style = "fg:cream bold"
+truncation_length = 2
+truncation_symbol = "…/"
+format = " [$path]($style)"
+
+[git_branch]
+style = "fg:muted"
+format = " [$symbol$branch]($style)"
+symbol = ""
+
+[git_status]
+style = "fg:muted"
+format = "[$all_status$ahead_behind]($style)"
